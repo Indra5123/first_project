@@ -1,7 +1,11 @@
-class calculator:
-  def __init__(self, x, y):
-    self.x = x
-    self.y = y
+class Calculator:
+    def __init__(self, x, y):
+      self.x = x
+      self.y = y
 
-if __name__ == __'main'__:
-  obj = calculator(10, 2)
+    def addition(self):
+      return self.x + self.y
+
+if __name__ == '__main__':
+  obj = Calculator(10, 2)
+  print(obj.addition())
